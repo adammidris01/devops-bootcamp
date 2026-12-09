@@ -1,0 +1,12 @@
+[
+    [
+        "nat-0de23ce9137179ac3",
+        "available"
+    ]
+]
+[
+    "54.255.1.4"
+]
+[
+    "820567439500.dkr.ecr.ap-southeast-1.amazonaws.com/devopsbootcamp/adamidris"
+]
