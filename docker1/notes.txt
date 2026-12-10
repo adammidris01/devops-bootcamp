@@ -1,0 +1,8 @@
+Docker version 29.6.2, build dfc4efb
+IMAGE                   ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:latest           694479177966       13.1MB         3.96MB        
+hello-world:latest      d773b3043ff1       25.9kB         9.49kB        
+infratify/card:latest   2414f6668e83         81MB         23.1MB        
+nginx:alpine            15306c4d7466        103MB         29.7MB        
+nginx:latest            de707b1306d4        255MB         69.8MB        
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
