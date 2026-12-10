@@ -1,0 +1,4 @@
+elastic-ip: 13.228.151.158
+web: web.udangceri.my (A record, proxied)
+tunnel: cloudflare2.udangceri.my
+ssl-mode: Flexible
