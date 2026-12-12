@@ -1,0 +1,8 @@
+820567439500.dkr.ecr.ap-southeast-1.amazonaws.com/devops-bootcamp/adammidris:v1   fa36de8ffcff        113MB           34MB   U    
+NETWORK ID     NAME      DRIVER    SCOPE
+445f7441fb4b   arena     bridge    local
+e2ff3be47c33   bridge    bridge    local
+1073baf5a66f   host      host      local
+c1ff7235de55   none      null      local
+DRIVER    VOLUME NAME
+local     me
