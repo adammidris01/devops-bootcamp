@@ -6,6 +6,12 @@ terraform {
       version = "~> 6.0"
     }
   }
+    backend "s3" {
+    bucket       = "devopsbootcamp-adam-2026-820567439500-ap-southeast-1-an"
+    key          = "terraform2/terraform.tfstate"
+    region       = "ap-southeast-1"
+    use_lockfile = true
+  }
 }
 
 provider "aws" {
